@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Novo Perfil",
+    "Projects": [
+      {
+        "Path": "FIAP.Administrativo.API\\FIAP.Administrativo.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FIAP.Administrativo.MVC\\FIAP.Administrativo.MVC.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
